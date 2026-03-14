@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us | Excella Learning Hub</title>
+  <title>About Us — Faith Learning Centre</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,14 +14,14 @@
         extend: {
           colors: {
             brand: {
-              50: '#F1F8E9',
-              100: '#DCEDC8',
-              200: '#C5E1A5',
-              300: '#9CCC65',
-              400: '#7CB342',
-              500: '#689F38',
-              600: '#558B2F',
-              700: '#33691E',
+              50: '#FDF2F2',
+              100: '#FCE4E4',
+              200: '#F9BFBF',
+              300: '#F08080',
+              400: '#C62828',
+              500: '#8B1A1A',
+              600: '#7B1616',
+              700: '#5C1010',
               dark: '#1A1A1A',
             }
           },
@@ -36,10 +36,10 @@
   <style>
     html { scroll-behavior: smooth; }
     .card-shadow {
-      box-shadow: 0 4px 20px rgba(124, 179, 66, 0.12), 0 1px 4px rgba(0,0,0,0.06);
+      box-shadow: 0 4px 20px rgba(139, 26, 26, 0.10), 0 1px 4px rgba(0,0,0,0.06);
     }
     .card-shadow-hover {
-      box-shadow: 0 8px 32px rgba(124, 179, 66, 0.2), 0 2px 8px rgba(0,0,0,0.08);
+      box-shadow: 0 8px 32px rgba(139, 26, 26, 0.18), 0 2px 8px rgba(0,0,0,0.08);
     }
   </style>
 </head>
@@ -50,7 +50,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16">
         <a href="index.html" class="flex items-center gap-3">
-          <img src="brand_assets/logo.png" alt="Excella Learning Hub" class="h-14 rounded-md" />
+          <img src="brand_assets/logo.png" alt="Faith Learning Centre" class="h-14 rounded-md" />
         </a>
         <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="sm:hidden text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 rounded p-1 hover:bg-white/10 active:bg-white/20 transition-colors duration-200">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -72,10 +72,10 @@
   </nav>
 
   <!-- Hero Banner -->
-  <section class="bg-brand-600 py-20">
+  <section class="bg-brand-500 py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h1 class="font-display text-4xl sm:text-5xl font-bold text-white">About Us</h1>
-      <p class="text-brand-100 mt-4 text-lg">Get to know the team behind Excella Learning Hub</p>
+      <p class="text-brand-200 mt-4 text-lg">Discover our story, mission, and the team behind Faith Learning Centre.</p>
     </div>
   </section>
 
@@ -84,20 +84,19 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div>
-          <img src="https://placehold.co/500x600/DCEDC8/33691E?text=Founder" alt="Founder" class="rounded-xl w-full card-shadow" />
+          <img src="https://placehold.co/500x600?text=Founder" alt="Founder" class="rounded-xl card-shadow w-full object-cover" />
         </div>
         <div>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark mb-6">Founder's Message</h2>
           <p class="text-gray-600 leading-relaxed mb-4">
-            When I founded Excella Learning Hub, I had one clear vision: to create a learning environment where every student feels supported, challenged, and inspired to reach their full potential.
+            When I founded Faith Learning Centre, my vision was simple — to create a nurturing environment where every student could discover their true academic potential. Having spent over a decade in education, I saw firsthand how the right guidance at the right time can transform a student's trajectory.
           </p>
           <p class="text-gray-600 leading-relaxed mb-4">
-            Having spent years in education, I saw too many students fall through the cracks — not because they lacked ability, but because they lacked the right guidance. At Excella, we bridge that gap with structured teaching, genuine care, and a relentless focus on results.
+            Our centre is built on the belief that learning should be purposeful, encouraging, and deeply personal. We don't just teach subjects — we build confidence, instil discipline, and inspire a genuine love for learning.
           </p>
           <p class="text-gray-600 leading-relaxed">
-            Our mission remains the same today as it was on day one: to help every student discover their strengths and excel beyond what they thought possible.
+            Every student who walks through our doors becomes part of the Faith family, and we are committed to walking alongside them on their academic journey.
           </p>
-          <p class="mt-6 font-display text-lg font-bold text-brand-600">— Founder, Excella Learning Hub</p>
         </div>
       </div>
     </div>
@@ -106,40 +105,39 @@
   <!-- Our Methodology -->
   <section class="py-20 bg-brand-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-6">Our Methodology</h2>
-      <p class="text-gray-600 text-center max-w-2xl mx-auto mb-14">A proven four-step approach that transforms how students learn and perform.</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-14">Our Methodology</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
         <div class="bg-white rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200 text-center">
           <div class="w-14 h-14 bg-brand-400 rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-white font-display font-bold text-xl">1</span>
+            <span class="text-white font-bold text-xl">1</span>
           </div>
           <h3 class="font-display text-lg font-bold text-brand-dark mb-3">Assess</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">We begin by understanding each student's current level, learning style, and areas that need attention.</p>
+          <p class="text-gray-600 text-sm leading-relaxed">We begin by understanding each student's current level, learning style, and areas that need strengthening.</p>
         </div>
 
         <div class="bg-white rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200 text-center">
           <div class="w-14 h-14 bg-brand-400 rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-white font-display font-bold text-xl">2</span>
+            <span class="text-white font-bold text-xl">2</span>
           </div>
           <h3 class="font-display text-lg font-bold text-brand-dark mb-3">Plan</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">A customised learning roadmap is created, targeting specific gaps while reinforcing strengths.</p>
+          <p class="text-gray-600 text-sm leading-relaxed">A personalised learning roadmap is crafted, targeting specific gaps while reinforcing existing strengths.</p>
         </div>
 
         <div class="bg-white rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200 text-center">
           <div class="w-14 h-14 bg-brand-400 rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-white font-display font-bold text-xl">3</span>
+            <span class="text-white font-bold text-xl">3</span>
           </div>
           <h3 class="font-display text-lg font-bold text-brand-dark mb-3">Teach</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Engaging lessons with clear explanations, worked examples, and guided practice build deep understanding.</p>
+          <p class="text-gray-600 text-sm leading-relaxed">Engaging lessons combine concept explanation, worked examples, and guided practice for deep understanding.</p>
         </div>
 
         <div class="bg-white rounded-xl p-8 card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200 text-center">
           <div class="w-14 h-14 bg-brand-400 rounded-full flex items-center justify-center mx-auto mb-5">
-            <span class="text-white font-display font-bold text-xl">4</span>
+            <span class="text-white font-bold text-xl">4</span>
           </div>
           <h3 class="font-display text-lg font-bold text-brand-dark mb-3">Review</h3>
-          <p class="text-gray-600 text-sm leading-relaxed">Regular assessments and feedback loops track progress and refine the approach as students grow.</p>
+          <p class="text-gray-600 text-sm leading-relaxed">Regular assessments and feedback loops ensure continuous progress and timely adjustments to the plan.</p>
         </div>
 
       </div>
@@ -149,34 +147,33 @@
   <!-- Teaching Team -->
   <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-6">Our Teaching Team</h2>
-      <p class="text-gray-600 text-center max-w-2xl mx-auto mb-14">Passionate educators dedicated to bringing out the best in every student.</p>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-brand-dark text-center mb-14">Our Teaching Team</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
         <div class="bg-brand-50 rounded-xl overflow-hidden card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
-          <img src="https://placehold.co/400x320/C5E1A5/33691E?text=Mr+Lee" alt="Mr Lee" class="w-full h-56 object-cover" />
+          <img src="https://placehold.co/400x320?text=Mr+David+Lim" alt="Mr David Lim" class="w-full h-56 object-cover" />
           <div class="p-6">
-            <h3 class="font-display text-lg font-bold text-brand-dark mb-1">Mr Lee Wei Ming</h3>
-            <p class="text-brand-600 text-sm font-medium mb-3">Mathematics</p>
-            <p class="text-gray-600 text-sm leading-relaxed">Former MOE teacher with over 8 years of experience. Specialises in making complex mathematical concepts accessible and engaging for students at all levels.</p>
+            <h3 class="font-display text-lg font-bold text-brand-dark mb-1">Mr David Lim</h3>
+            <p class="text-brand-500 text-sm font-medium mb-3">Mathematics</p>
+            <p class="text-gray-600 text-sm leading-relaxed">NUS Mathematics graduate with 8 years of experience teaching O-Level and A-Level Mathematics. Known for making complex concepts accessible.</p>
           </div>
         </div>
 
         <div class="bg-brand-50 rounded-xl overflow-hidden card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
-          <img src="https://placehold.co/400x320/C5E1A5/33691E?text=Ms+Chen" alt="Ms Chen" class="w-full h-56 object-cover" />
+          <img src="https://placehold.co/400x320?text=Ms+Rachel+Ng" alt="Ms Rachel Ng" class="w-full h-56 object-cover" />
           <div class="p-6">
-            <h3 class="font-display text-lg font-bold text-brand-dark mb-1">Ms Chen Hui Ling</h3>
-            <p class="text-brand-600 text-sm font-medium mb-3">Science</p>
-            <p class="text-gray-600 text-sm leading-relaxed">NUS Chemistry graduate with a passion for hands-on learning. Known for her clear explanations and ability to help students tackle challenging exam questions with confidence.</p>
+            <h3 class="font-display text-lg font-bold text-brand-dark mb-1">Ms Rachel Ng</h3>
+            <p class="text-brand-500 text-sm font-medium mb-3">Science</p>
+            <p class="text-gray-600 text-sm leading-relaxed">NTU Chemistry honours graduate, former MOE teacher with 6 years of experience. Specialises in building strong conceptual foundations.</p>
           </div>
         </div>
 
         <div class="bg-brand-50 rounded-xl overflow-hidden card-shadow hover:card-shadow-hover transform hover:scale-105 active:scale-95 transition-transform duration-200">
-          <img src="https://placehold.co/400x320/C5E1A5/33691E?text=Ms+Ng" alt="Ms Ng" class="w-full h-56 object-cover" />
+          <img src="https://placehold.co/400x320?text=Ms+Karen+Teo" alt="Ms Karen Teo" class="w-full h-56 object-cover" />
           <div class="p-6">
-            <h3 class="font-display text-lg font-bold text-brand-dark mb-1">Ms Ng Shu Wen</h3>
-            <p class="text-brand-600 text-sm font-medium mb-3">English &amp; GP</p>
-            <p class="text-gray-600 text-sm leading-relaxed">Published writer and experienced English tutor. Brings a creative approach to comprehension, essay writing, and oral communication that students genuinely enjoy.</p>
+            <h3 class="font-display text-lg font-bold text-brand-dark mb-1">Ms Karen Teo</h3>
+            <p class="text-brand-500 text-sm font-medium mb-3">English & GP</p>
+            <p class="text-gray-600 text-sm leading-relaxed">English Literature graduate with 7 years of tutoring experience. Expert in essay writing, comprehension strategies, and oral communication.</p>
           </div>
         </div>
 
@@ -189,8 +186,8 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
         <div>
-          <img src="brand_assets/logo.png" alt="Excella Learning Hub" class="h-14 rounded-md mb-4" />
-          <p class="text-gray-400 text-sm leading-relaxed">Empowering students with the knowledge, confidence, and skills to excel in their studies and beyond.</p>
+          <img src="brand_assets/logo.png" alt="Faith Learning Centre" class="h-14 rounded-md mb-4" />
+          <p class="text-gray-400 text-sm leading-relaxed">Learn in Faith, Serve with Love. Empowering students with the knowledge, confidence, and skills to excel.</p>
         </div>
         <div>
           <h3 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Quick Links</h3>
@@ -204,14 +201,14 @@
         <div>
           <h3 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Contact</h3>
           <ul class="space-y-2">
-            <li class="text-gray-400 text-sm">excellahub@gmail.com</li>
-            <li class="text-gray-400 text-sm">liyunxiu@gmail.com</li>
-            <li><a href="https://www.facebook.com/excellalearning/" class="text-gray-400 text-sm hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400 rounded transition-colors duration-200">Facebook</a></li>
+            <li class="text-gray-400 text-sm">shaodan@gmail.com</li>
+            <li class="text-gray-400 text-sm">info@faithchurch.sg</li>
+            <li><a href="https://www.facebook.com/Faithmusiccentre/mentions/" class="text-gray-400 text-sm hover:text-brand-300 focus-visible:ring-2 focus-visible:ring-brand-400 rounded transition-colors duration-200">Facebook</a></li>
           </ul>
         </div>
       </div>
       <div class="border-t border-gray-700 mt-10 pt-8 text-center">
-        <p class="text-gray-500 text-sm">&copy; 2025 Excella Learning Hub. All rights reserved.</p>
+        <p class="text-gray-500 text-sm">&copy; 2025 Faith Learning Centre. All rights reserved.</p>
       </div>
     </div>
   </footer>
